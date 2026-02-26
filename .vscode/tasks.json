@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Compile main.cpp",
+			"type": "shell",
+			"command": "g++ -o RPGMakerClone main.cpp game/GameLogic.cpp inventory/InventoryMenu.cpp menus/LoadGameMenu.cpp menus/MainMenu.cpp menus/NewGameMenu.cpp menus/OptionsMenu.cpp menus/PauseMenu.cpp player/Player.cpp quit/QuitMenu.cpp save/SaveMenu.cpp status/StatusMenu.cpp ui/UIButton.cpp ui/UIElement.cpp ui/UILabel.cpp ui/UIMenu.cpp ui/UISlider.cpp ui/UITextField.cpp ui/UIWindow.cpp -I. -std=c++17",
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Compile main.cpp (TEMP on D)",
+			"type": "shell",
+			"command": "$env:TEMP='D:\\src\\tmp'; $env:TMP='D:\\src\\tmp'; g++ -o RPGMakerClone main.cpp game/GameLogic.cpp inventory/InventoryMenu.cpp menus/LoadGameMenu.cpp menus/MainMenu.cpp menus/NewGameMenu.cpp menus/OptionsMenu.cpp menus/PauseMenu.cpp player/Player.cpp quit/QuitMenu.cpp save/SaveMenu.cpp status/StatusMenu.cpp ui/UIButton.cpp ui/UIElement.cpp ui/UILabel.cpp ui/UIMenu.cpp ui/UISlider.cpp ui/UITextField.cpp ui/UIWindow.cpp -I. -std=c++17",
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		}
+	]
+}
